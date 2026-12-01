@@ -1,0 +1,18 @@
+=== PARTE 2: Explicação Conceitual ===
+[Prompt Simples]
+O que é uma pilha (Stack) em computação?
+
+[Prompt Elaborado]
+Atue como um professor universitário de Ciência da Computação. Explique o conceito de Pilha (Stack) para um estudante iniciante, utilizando uma analogia com o mundo real (como pratos empilhados), cite exemplos de onde é usada na programação e estruture a resposta em tópicos claros.
+
+=== PARTE 3: Geração de Código ===
+[Prompt Inicial de Código]
+Escreva um programa em Python que inverta uma string usando uma estrutura de dados de pilha.
+
+=== PARTE 4: Melhorando o Prompt ===
+[Prompt Aprimorado]
+Escreva um programa completo em Python 3 para inverter uma string utilizando uma classe Pilha implementada com listas. O código deve incluir:
+1. Comentários explicativos detalhados em cada função.
+2. Exemplos claros de entrada e saída no bloco principal (main).
+3. Tratamento de erros caso a pilha esteja vazia ao tentar desempilhar.
+4. Nível de explicação adequado para um estudante do primeiro semestre de Ciência da Computação.
