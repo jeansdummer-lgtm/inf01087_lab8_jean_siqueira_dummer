@@ -15,3 +15,4 @@ Escreva um programa em Python que inverta uma string.
 
 [Prompt 4.1 - Aprimorado]
 Escreva um programa em Python completo para inverter uma string. O nível da explicação deve ser para iniciantes em programação, acompanhado de comentários detalhados linha por linha. Inclua um exemplo prático de entrada e saída esperada, além de um tratamento de erros básico para validar se o usuário inseriu um valor textual válido ou vazio.
+  
